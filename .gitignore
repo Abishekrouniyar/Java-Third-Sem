@@ -1,44 +1,195 @@
-# Ignore compiled class files
+# ===== C & C++ =====
+
+# Object files
+*.o
+*.obj
+*.elf
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.dmp
+
+# Build directories
+/build/
+/bin/
+/Debug/
+/Release/
+
+# ===== Java =====
+
+# Compiled class files
 *.class
 
-# Ignore build directories (common for Maven, Gradle, etc.)
+# Build directories
 /bin/
 /build/
 /out/
+target/
 
-# Ignore VS Code workspace settings and local history
-.vscode/
-.history/
+# Maven & Gradle
+.gradle/
+/build/
 
-# Ignore Eclipse project files (if ever used)
-/.project
-/.classpath
-/.settings/
-
-# Ignore IntelliJ IDEA files (if ever used)
-/.idea/
-/*.iml
-
-# Ignore logs
-*.log
-
-# Ignore OS files
-.DS_Store
-Thumbs.db
-
-# Ignore Java package files
+# Java archives
 *.jar
 *.war
 *.ear
 
-# Ignore Maven specific
+# ===== Python =====
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
 target/
 
-# Ignore Gradle specific
-.gradle/
-build/
+# Jupyter Notebook
+.ipynb_checkpoints
 
-# Ignore VS Code launch and task configs (optional, but usually shared)
-/.vscode/launch.json
-/.vscode/tasks.json
+# IPython
+profile_default/
+ipython_config.py
 
+# pyenv
+.python-version
+
+# pipenv
+pipenv.lock
+
+# pytest
+.cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pyre type checker
+.pyre/
+
+# ===== R =====
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+
+# Example files
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+.Rproj
+
+# Output files
+*.RData
+*.rda
+*.rds
+
+# Temporary files created by R
+*.Rtmp*
+
+# Packrat package management folder
+packrat/lib-R/
+
+# renv package management folder
+renv/library/
+renv/python/
+
+# ===== Common =====
+
+# IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+*.dSYM
