@@ -1,0 +1,44 @@
+# Ignore compiled class files
+*.class
+
+# Ignore build directories (common for Maven, Gradle, etc.)
+/bin/
+/build/
+/out/
+
+# Ignore VS Code workspace settings and local history
+.vscode/
+.history/
+
+# Ignore Eclipse project files (if ever used)
+/.project
+/.classpath
+/.settings/
+
+# Ignore IntelliJ IDEA files (if ever used)
+/.idea/
+/*.iml
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Java package files
+*.jar
+*.war
+*.ear
+
+# Ignore Maven specific
+target/
+
+# Ignore Gradle specific
+.gradle/
+build/
+
+# Ignore VS Code launch and task configs (optional, but usually shared)
+/.vscode/launch.json
+/.vscode/tasks.json
+
