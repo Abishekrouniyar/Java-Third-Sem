@@ -9,7 +9,7 @@ public class inhe{
 
 class Animal{
     void eat(){
-        System.out.println("eating");
+        System.out.println("eating 123");
     }
 }
 class Dog extends Animal{
